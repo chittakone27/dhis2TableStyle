@@ -1,0 +1,93 @@
+/* Toggle icons for open/close folders */
+.react-dropdown-tree-select .toggle {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  margin-right: 6px;
+  vertical-align: middle;
+  background-size: contain;
+  background-repeat: no-repeat;
+  text-indent: -9999px; /* hide text */
+  background-image: url("../../icons/Open.png"); /* default closed icon */
+}
+
+.react-dropdown-tree-select .toggle.expanded {
+  background-image: url("../../icons/Close.png"); /* open icon */
+}
+
+.react-dropdown-tree-select .toggle::after {
+  display: none !important; /* hide default arrow */
+}
+
+/* Limit dropdown content height and enable scroll */
+.react-dropdown-tree-select .dropdown-content {
+  max-height: 400px;        /* limit height */
+  min-width: 300px;         /* optional min width */
+  max-width: 500px;         /* limit max width */
+  overflow-y: auto;         /* vertical scroll */
+  overflow-x: hidden;       /* hide horizontal scroll */
+  border: 1px solid #ccc;  /* optional border */
+  border-radius: 6px;       /* rounded edges */
+  padding: 4px;             /* optional padding */
+  box-sizing: border-box;
+  background: white;        /* dropdown background */
+  z-index: 9999;            /* ensure it appears above other elements */
+}
+
+/* Scrollable wrapper if needed (for inner container) */
+.dropdown-scroll-container {
+  max-height: 250px;        /* fixed height for scrollable area */
+  overflow-y: auto;
+}
+
+/* Hide radios for parent or non-selectable nodes */
+.non-selectable-node input[type="radio"] {
+  display: none !important;
+}
+
+/* Table styling (optional, for modern table layout) */
+.modern-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.modern-table thead {
+  background: linear-gradient(90deg, #4e54c8, #8f94fb);
+  color: white;
+}
+
+.modern-table th,
+.modern-table td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.modern-table tbody tr {
+  background-color: #f9f9f9;
+  transition: all 0.2s ease-in-out;
+}
+
+.modern-table tbody tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+.modern-table tbody tr:hover {
+  background-color: #e0e0ff;
+}
+
+.modern-table th:first-child {
+  border-top-left-radius: 12px;
+}
+
+.modern-table th:last-child {
+  border-top-right-radius: 12px;
+}
+
+/* Lao language toast styling */
+.lao-toast {
+  font-family: "Noto Sans Lao", sans-serif;
+}

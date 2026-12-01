@@ -1,0 +1,23 @@
+{
+  "launch_path": "index.html",
+  "default_locale": "en",
+  "activities": {
+    "dhis": {
+      "href": "*"
+    }
+  },
+  "appType": "DASHBOARD_WIDGET",
+  "name": "ຈຳນວນສະຖານທີ່ທີ ມີການຮ້ອງຂໍປ່ຽນຈຸດພິກັດທີ່ຕັ້ງໃນລະບົບ",
+  "version": "0.1.1",
+  "description": "DASHBOARD WIDGET APP",
+  "developer": {
+    "name": "owen"
+  },
+  "key": "Approval_of_Number_of_Deaths",
+  "short_name": "Approval of Number of Deaths",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
